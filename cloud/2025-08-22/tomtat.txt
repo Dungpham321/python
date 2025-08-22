@@ -1,0 +1,54 @@
+**Tóm tắt Tài liệu Hướng dẫn Sử dụng Phần mềm Quản lý Thiết bị Trường học**
+
+Đây là tài liệu hướng dẫn sử dụng phần mềm dành cho cán bộ, nhân viên để quản lý, đánh giá và khai thác thiết bị trong trường học.
+
+**1. Giới thiệu chung**
+*   **Mục đích:** Hướng dẫn người dùng sử dụng phần mềm, cập nhật và khai thác dữ liệu thiết bị một cách nhanh chóng, thuận tiện.
+*   **Nội dung tài liệu:** Bao gồm phần giới thiệu và phần hướng dẫn chi tiết các chức năng.
+
+**2. Hướng dẫn Đăng nhập**
+*   Truy cập hệ thống qua trình duyệt web tại địa chỉ: `https://songmaqlthietbi.pmgdt.vn/`
+*   Đăng nhập bằng tài khoản và mật khẩu được cấp ban đầu (có thể đổi sau).
+
+**3. Giao diện chính & Chức năng chung**
+Sau khi đăng nhập, giao diện chính bao gồm các mục chính:
+*   Trang cấp, mượn, trả thiết bị
+*   Quản lý thiết bị
+*   Báo cáo thống kê
+*   Danh mục hệ thống
+*   Cấu hình hệ thống
+
+Các tính năng chung được mô tả:
+*   **Ghi nhớ tài khoản:** Để không phải nhập lại thông tin đăng nhập.
+*   **Hỗ trợ qua Zalo & SĐT:** Cung cấp kênh liên hệ hỗ trợ nhanh.
+*   **Quên mật khẩu:** Cho phép lấy lại mật khẩu qua email đã đăng ký.
+*   **Quản lý Tài khoản cá nhân:** Xem thông tin, đổi mật khẩu, thoát hệ thống.
+*   **Thông báo & Tin nhắn:** Nhận và xem thông báo, tin nhắn từ hệ thống.
+
+**4. Hướng dẫn các chức năng nghiệp vụ chính**
+
+*   **Quản lý Người dùng:** Tạo, sửa, xóa, duyệt tài khoản người dùng và phân quyền.
+*   **Gửi Tin nhắn:** Gửi tin nhắn nội bộ trong đơn vị.
+*   **Quản lý Danh mục:**
+    *   Phòng ban
+    *   Cán bộ
+    *   Kho thiết bị
+    *   Nhà cung cấp
+    (Cho phép Thêm, Sửa, Xóa, tìm kiếm các danh mục này)
+*   **Báo cáo Thống kê:** Xem và khai thác các báo cáo tổng hợp về thiết bị.
+*   **Quản lý Thiết bị:**
+    *   **Thiết bị thuê/mượn & trang cấp:** Quản lý danh sách, thêm thiết bị thủ công hoặc nhập từ file Excel, in tem.
+    *   **Đề xuất mua thiết bị:** Tạo và quản lý các phiếu đề xuất mua sắm.
+    *   **Kiểm kê thiết bị:** Tạo đợt kiểm kê, cập nhật tình trạng thiết bị.
+*   **Nghiệp vụ Trang cấp, Mượn, Trả:**
+    *   **Đăng ký mượn:** Tạo phiếu đăng ký mượn thiết bị.
+    *   **Quản lý mượn trả:** Xử lý việc cho mượn và nhận trả thiết bị, có thể kế thừa từ phiếu đăng ký.
+    *   **Bàn giao tiền mặt:** Tạo biên bản bàn giao tiền.
+    *   **Trang cấp thiết bị:** Tạo biên bản trang cấp (cấp phát) thiết bị.
+    *   **Mất hỏng thiết bị:** Ghi nhận và quản lý thiết bị bị mất hoặc hỏng.
+    *   **Thanh lý thiết bị:** Tạo biên bản thanh lý thiết bị.
+*   **Quản lý khác:**
+    *   **Key bản quyền:** Quản lý key phần mềm và thiết bị đi kèm.
+    *   **Chương trình mượn:** Quản lý các chương trình, dự án mượn thiết bị cụ thể.
+
+Tài liệu cung cấp hướng dẫn từng bước (B1, B2, B3...) cùng các lưu ý cho từng chức năng kể trên.
