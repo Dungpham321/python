@@ -9,10 +9,10 @@ from datetime import datetime
 import os
 
 # --- Cấu hình Deepseek ---
-API_KEY = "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"
+API_KEY = st.secrets["deepseek"]["api_key"]
 MODEL = "deepseek/deepseek-chat-v3.1"
-REFERER = "https://your-app.vercel.app"
-TITLE = "Deepseek Summarizer"
+REFERER = st.secrets["deepseek"]["referer"]
+TITLE = st.secrets["deepseek"]["title"]
 
 # --- Hàm trích xuất nội dung ---
 def extract_text(file, file_type):

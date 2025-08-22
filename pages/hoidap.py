@@ -7,10 +7,10 @@ import re
 import time
 
 # --- Cấu hình Deepseek ---
-API_KEY = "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"
+API_KEY = st.secrets["deepseek"]["api_key"]
 MODEL = "deepseek/deepseek-chat-v3.1"
-REFERER = "https://your-app.vercel.app"
-TITLE = "Deepseek Chatbot"
+REFERER = st.secrets["deepseek"]["referer"]
+TITLE = st.secrets["deepseek"]["title"]
 
 # --- Đọc nội dung tóm tắt ---
 def load_summary():
