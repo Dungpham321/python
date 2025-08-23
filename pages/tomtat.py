@@ -5,7 +5,7 @@ import json
 from io import BytesIO
 from datetime import datetime
 import os
-from utils import extract_text, list_all_files, display_tree_with_expander, get_file_hash
+from utils import extract_text, display_tree_with_expander, get_file_hash
 # --- Cấu hình Deepseek ---
 API_KEY = st.secrets["deepseek"]["api_key"]
 MODEL = "openai/gpt-oss-20b:free"

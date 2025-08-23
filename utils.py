@@ -5,7 +5,6 @@ from io import BytesIO
 import streamlit as st
 from docx import Document
 import hashlib
-from sentence_transformers import SentenceTransformer, util
 import streamlit as st
 # --- Hàm trích xuất nội dung ---
 def extract_text(file, file_type):
@@ -65,12 +64,5 @@ def get_file_hash(path):
             return hashlib.md5(f.read()).hexdigest()
     except:
         return None
-model_embed = SentenceTransformer("VoVanPhuc/sup-SimCSE-VietNamese-phobert-base")
-def find_top_chunks_by_embedding(chunks, question, top_k=3):
-    question_embedding = model_embed.encode(question, convert_to_tensor=True)
-    chunk_embeddings = model_embed.encode(chunks, convert_to_tensor=True)
-    scores = util.cos_sim(question_embedding, chunk_embeddings)[0]
-    top_indices = scores.topk(k=top_k).indices
-    selected_chunks = [chunks[i] for i in top_indices]
-    return "\n".join(selected_chunks)
+
 
