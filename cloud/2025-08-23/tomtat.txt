@@ -1,0 +1,52 @@
+**Tóm tắt quy trình cài đặt và cấu hình hệ thống NEAC**
+
+---
+
+### 1. Yêu cầu chuẩn bị
+| Mục | Yêu cầu |
+|---|---|
+| **Hệ điều hành** | Windows Server 2012 R2 Standard |
+| **Web server** | IIS (7.0 trở lên) |
+| **Framework** | .NET Core (3.1.x) |
+| **CSDL** | Microsoft SQL Server 2016 Standard |
+| **SSMS** | Version 17.2 |
+
+---
+
+### 2. Cài đặt dịch vụ nền
+1. **IIS** – Add role “Web Server (IIS)” trong Server Manager, chọn các roles/services cần thiết và cài đặt.  
+2. **.NET Core hosting** – Chạy `dotnet-hosting‑3.1.*.exe`.  
+3. **SQL Server 2016** – Chạy `Setup.exe`, chọn “New…”, nhập Product Key (hoặc Evaluation), chấp nhận license, chọn modules (Database Engine, Reporting Services, Analysis Services…) và cài đặt.  
+4. **SQL Server Management Studio 17.2** – Cài đặt qua `SSMS‑Setup‑ENU.msi`.
+
+---
+
+### 3. Cài đặt phần mềm NEAC
+| Thành phần | Các bước chính |
+|---|---|
+| **NEAC_WEB** | 1. Truy cập MS‑SQL, tạo DB `NEAC_WEB`. <br>2. Restore từ file `NEAC_WEB.bak`. <br>3. Sao chép mã nguồn vào `C:\inetpub\wwwroot\NEAC_WEB`. <br>4. Tạo Website “NEAC_WEB” trong IIS; cấu hình physical path, IP/Hostname. <br>5. Chỉnh sửa `Web.config` (SQL server, DB, user, password). |
+| **NEAC_CORE** | 1. Restore DB `NEAC_CORE`. <br>2. Sao chép mã nguồn vào thư mục tương ứng. <br>3. Tạo site “NEAC_CORE” trong IIS; trong Application Pools set `.NET CLR version = No Managed Code`. <br>4. Chỉnh sửa `appsettings.json` (ServerUrl, connection string…) |
+| **NEAC_CLIENT** | 1. Sao chép mã nguồn vào thư mục `NEAC_CLIENT`. <br>2. Tạo site “NEAC_CLIENT” trong IIS. <br>3. Chỉnh sửa file `global/App.Config.js` (địa chỉ service Core). |
+
+---
+
+### 4. Cấu hình phần mềm
+| Cấu hình | Nội dung |
+|---|---|
+| **Tài khoản** | Thay đổi mật khẩu, quản lý người dùng (tạo, sửa, xoá, reset, xuất danh sách). |
+| **Nhóm người dùng / Phân quyền** | Tạo nhóm, gán users, gán quyền cho nhóm. |
+| **Cấu hình hệ thống** | Lịch sử đăng nhập & hoạt động, tiêu đề trang, contact, icon favicon. |
+| **Email** | Server SMTP, SSL, cổng, tài khoản và mật khẩu. |
+
+---
+
+### 5. Sao lưu toàn bộ dữ liệu
+| Thành phần | Thủ tục |
+|---|---|
+| **Mã nguồn** | Dừng site trong IIS → sao chép thư mục `NEAC_*` tới thư mục lưu trữ. |
+| **CSDL** | Trong SSMS → right‑click DB → Task → Backup → lưu file `.bak` vào thư mục backup. |
+
+---
+
+**Kết luận:**  
+Bằng các bước trên (cài IIS, .NET Core, SQL Server, SSMS, cài & cấu hình 3 component – WEB, CORE, CLIENT, thiết lập tài khoản/đổi mật khẩu, quản lý nhóm & phân quyền, cấu hình hệ thống và email; sao lưu mã nguồn & CSDL), hệ thống NEAC hoạt động ổn định trên Windows Server 2012 R2.

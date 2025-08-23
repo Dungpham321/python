@@ -1,0 +1,63 @@
+
+--- 📄 tomtat20250823102526.txt ---
+**Tóm tắt tài liệu hướng dẫn sử dụng Phần mềm Quản lý Thiết bị Trường học (năm 2025)**  
+
+---
+
+### 1. Giới thiệu  
+- Tài liệu hướng dẫn nhân viên, cán bộ thư cường hệ thống quản lý thiết bị trường học.  
+- Nội dung bao gồm cách truy cập, đăng nhập, sử dụng các chức năng chính và thao tác quản trị.  
+
+### 2. Khởi động và đăng nhập  
+1. **Mở trình duyệt** và nhập địa chỉ web: `https://songmaqlthietbi.pmgdt.vn/`.  
+2. Nhập **tài khoản – mật khẩu** (được cung cấp lúc đầu) và nhấn **Đăng nhập**.  
+3. Nếu sai thông tin, hệ thống hiện cảnh báo.  
+4. Giao diện Đăng nhập chính: trang chủ với các module:  
+   - Trang cấp, mượn, trả thiết bị  
+   - Quản lý thiết bị  
+   - Báo cáo thống kê  
+   - Danh mục hệ thống  
+   - Cấu hình hệ thống  
+
+### 3. Các tính năng chung  
+| Tính năng | Mô tả | Thao tác |
+|-----------|-------|----------|
+| **Ghi nhớ tài khoản** | Để không phải nhập lại mỗi lần truy cập | Đánh dấu “ghi nhớ” khi đăng nhập |
+| **Nhóm Zalo hỗ trợ** | Liên hệ nhanh với bộ phận hỗ trợ | Chèn liên kết dẫn tới nhóm |
+|ố điện thoại hỗ trợ** | Thông tin liên lạc khi cần giúp đỡ | Hiển thị ngay trên giao diện |
+| **Quên mật khẩu** | Lấy lại mật khẩu qua email | Bấm “Quên mật khẩu”, nhập tên đăng nhập, nhận mã qua email |
+| **Quản lý tài khoản** | Cập nhật thông tin cá nhân, thay đổi mật khẩu, thoát | Chọn “Tài khoản” → “Quản lý người dùng” |
+| **Thông báo & tin nhắn** | Xem số thông báo/tin nhắn mới & đọc nội dung | Nhấn biểu tượng chuông hoặc thư |
+| **Quản trị người dùng** | Thêm, sửa, xoá, duyệt, hủy duyệt tài khoản | Chọn “Người dùng” → thao tác tương ứng |
+
+### 4. Danh mục & cấu hình hệ thống  
+- **Phòng ban**: Thêm, sửa, xoá phòng ban.  
+- **Cán bộ**: Quản lý danh sách cán bộ.  
+- **Kho thiết bị**: Thêm, sửa, xoá kho.  
+- **Nhà cung cấp**: Quản lý nhà cung cấp thiết bị.  
+- **Tham số báo cáo**: Cấu hình các tham số (không gian, loại dữ liệu) cho các báo cáo.  
+
+### 5. Báo cáo thống kê  
+- Truy cập “Báo cáo tổng hợp” → chọn báo cáo cần xem → thiết lập điều kiện → hiển thị kết quả.  
+
+### 6. Quản lý thiết bị  
+- **Thiết bị thuê/mượn**: Thêm, sửa, xoá, tìm kiếm, in tem, nhập từ Excel.  
+- **Thiết bị trang cấp**: Quản lý danh sách thiết bị trang cấp.  
+- **Đề xuất mua thiết bị**: Lập đề xuất, thêm danh sách thiết bị, in phiếu.  
+- **Kiểm kê thiết bị**: Tạo đợt kiểm kê, nhập số lượng, thông tin trạng thái.  
+
+### 7. Quản lý mượn/trả và tài chính  
+- **Đăng ký mượn**: Tạo phiếu mượn, chọn thiết bị từ danh sách “chương trình mượn”.  
+- **Quản lý mượn trả**: Tạo phiếu bàn giao, chuyển từ đăng ký mượn.  
+- **Bàn giao tiền mặt**: Lưu biên bản bàn giao tiền mặt, danh sách mệnh giá.  
+- **Trang cấp thiết bị**: Ghi chép biên bản, danh sách thiết bị trang cấp.  
+- **Mất hỏng thiết bị**: Lưu phiếu mất hỏng, danh sách thiết bị.  
+- **Thanh lý thiết bị**: Lưu phiếu thanh lý, danh sách thiết bị.  
+
+### 8. Quản lý key bản quyền & chương trình mượn  
+- **Key bản quyền**: Ghi hiệu số key, ngày hết hạn, chéo thiết bị.  
+- **Chương trình mượn**: Lập chương trình, thêm thiết bị vào danh sách.  
+
+---
+
+**Nhìn chung**, tài liệu cung cấp hướng dẫn chi tiết từ login, thiết lập người dùng, quản trị danh mục, cho tới các thao tác nghiệp vụ chính (đăng ký/mượn/phân phối thiết bị, kiểm kê, báo cáo). Độ chi tiết cao giúp người dùng nhanh chóng nắm bắt quy trình và thao tác trong hệ thống.

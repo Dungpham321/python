@@ -16,5 +16,5 @@ Chào Dũng 👋
 Chọn chức năng bên dưới:
 
 👉 [**Tóm tắt tài liệu**](./tomtat)  
-👉 [**Hỏi đáp từ nội dung tóm tắt**](./hoidap)
+👉 [**Hỏi đáp từ nội dung tóm tắt**](./hoidap?ma={ma})
 """)

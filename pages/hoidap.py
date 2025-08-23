@@ -5,26 +5,21 @@ import json
 from datetime import datetime
 import re
 import time
-
+from utils import find_top_chunks_by_embedding
 # --- Cấu hình Deepseek ---
 API_KEY = st.secrets["deepseek"]["api_key"]
-MODEL = "deepseek/deepseek-chat-v3.1"
+MODEL = "openai/gpt-oss-20b:free"
 REFERER = st.secrets["deepseek"]["referer"]
 TITLE = st.secrets["deepseek"]["title"]
-
+ma =  st.query_params.get("ma")
 # --- Đọc nội dung tóm tắt ---
 def load_summary():
-    today = datetime.today().strftime("%Y-%m-%d")
-    file_path = os.path.join("cloud", today, "tomtat.txt")
+    file_path = os.path.join("cloud", ma, "merged_file.txt")
     if os.path.exists(file_path):
         with open(file_path, "r", encoding="utf-8") as f:
             return f.read()
     else:
-        file_path = os.path.join("cloud", "2025-08-22", "tomtat.txt")
-        with open(file_path, "r", encoding="utf-8") as f:
-            return f.read()
-    return None
-
+        return "❌ Bạn chưa gộp file tài liệu merged_file.txt trong thư mục"
 # --- Gọi Deepseek ---
 def ask_deepseek(context, question):
     prompt = f"Dựa trên văn bản sau, hãy trả lời câu hỏi bằng tiếng Việt: \n{context} \nCâu hỏi: {question}"
@@ -67,7 +62,7 @@ st.markdown("""
     </style>
 """, unsafe_allow_html=True)
 st.set_page_config(page_title="💬 Chatbot hỏi đáp", layout="wide")
-st.markdown("<h1 style='text-align: center;'>🤖 Chatbot hỏi đáp từ tài liệu</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align: center;'>🤖 Chatbot chăm sóc khách hàng</h1>", unsafe_allow_html=True)
 
 if "context" not in st.session_state:
     try:
