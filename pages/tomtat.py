@@ -39,7 +39,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 st.set_page_config(page_title="📄 Tóm tắt tài liệu", layout="wide")
 
-st.title("📄 Tóm tắt nội dung tài liệu bằng Deepseek")
+st.title("📄 Tóm tắt nội dung tài liệu bằng GPT")
 col1, col2, col3 = st.columns([1, 2, 1])
 with col1:
     file_type = st.selectbox("📂 Chọn loại file", ["docx", "pdf", "txt"])
