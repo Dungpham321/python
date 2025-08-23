@@ -5,7 +5,6 @@ import json
 from datetime import datetime
 import re
 import time
-from utils import find_top_chunks_by_embedding
 # --- Cấu hình Deepseek ---
 API_KEY = st.secrets["deepseek"]["api_key"]
 MODEL = "openai/gpt-oss-20b:free"
